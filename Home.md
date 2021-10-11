@@ -13,4 +13,16 @@ So, without further ado, here's our plan and how the repository is structured:
 
 Hence, `compatible` will be first merged into `master` to ensure we have a usable `angular_components`, and after some hard work, `dev` will then be merged into `master` so that Angular devs can enjoy [sound null safety](https://dart.dev/null-safety)!
 
+## `compatible`
+
+Our first priority is to make sure that `angular_components` is compatible with the latest Angular v7. See issues labeled [`compatible`](https://github.com/angulardart-community/angular_components/labels/compatibility), and pick one (or usually, part of it) up! No contribution is too small, and all great projects are built from small commits!
+
+## `dev`
+
+You are still welcome to migrate the code! Every commit to `compatible` will get merged into `dev`. So, as long as you frequently pull in the latest changes **from your fork**, the chances of you doing redundant work is pretty small, though not zero.
+
+Currently there's a helper [script](https://github.com/angulardart-community/angular_components/blob/dev/angular_components/tool/grind.dart) that tells you how many files have been migrated (i.e. passed static analysis) and the location of those that still need some work. Run `dart run grinder` to use it!
+
+## Building the gallery & Testing
+
 [WIP]
