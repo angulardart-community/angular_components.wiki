@@ -4,6 +4,8 @@ From now on, we will refer AngularDart as "Angular". We will explicitly say Angu
 
 So, without further ado, here's our plan and how the repository is structured:
 
+_**INACCURATE NOW! WILL BE UPDATED ASAP!**_
+
 ## Branches
 
 - `master`: just your normal master branch.
