@@ -9,8 +9,9 @@ So, without further ado, here's our plan and how the repository is structured:
 - `master`: this is not actually used.
 - `compatible`: where work is done to make sure `angular_components` is compatible with the latest Angular v7. The project board is [here](https://github.com/angulardart-community/angular_components/projects/1). `compatible` gets merged into `null-safety` branch frequently, and after it is complete, it will be merged into the `master` branch.
 - `null-safety`: where migration to null safety happens. The Project board can be found [here](https://github.com/angulardart-community/angular_components/projects/2). Because (as of the current state), null safety migration will be done by hand and we don't need to touch any part that is causing incompatibility, the `compatible` branch will continuously merge into `null-safety` to prevent a merge hell in the end.
+- `main`: the contents of the code is the same as `null-safety`, but it's the renamed version and uses the forked `ngdart`. This will soon be the default branch.
 - `dev`: this is a fast-track migration, mainly contributed by @dukefirehawk, to get examples running and then fix broken UI issues one by one (Not all are fixed). It is the basis for `null-safety` and you can try it out now as a pre-release pub package here: https://pub.dev/packages/ngcomponents/versions/2.0.0-dev.1
-- rest of the branches: from the original repo, kept for no reason.
+- rest of the branches: mostly stale, kept for legacy reasons.
 
 Hence, `compatible` will be first merged into `master` to ensure we have usable `angular_components`, and after some hard work, `null-safety` will then be merged into `master` so that Angular devs can enjoy [sound null safety](https://dart.dev/null-safety)!
 
